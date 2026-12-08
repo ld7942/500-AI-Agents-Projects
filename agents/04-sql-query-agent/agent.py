@@ -101,7 +101,7 @@ def build_agent(db_path: str, read_only: bool = True):
         llm=llm,
         toolkit=toolkit,
         agent_type=AgentType.ZERO_SHOT_REACT_DESCRIPTION,
-        verbose=False,
+        verbose=True,
     )
     return agent, db
 
